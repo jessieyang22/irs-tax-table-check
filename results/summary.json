@@ -1,0 +1,78 @@
+{
+  "source_pdf": "https://www.irs.gov/pub/irs-pdf/i1040gi.pdf",
+  "source_sha256": "482e9c487c608f1bbeaceef35bc3c0933e8b35443cfff447e4279d590468364a",
+  "table_rows": 2062,
+  "table_cells": 8248,
+  "skipped_tokens": 110,
+  "cells_ending_in_50_cents_before_rounding": 5341,
+  "variants": {
+    "decimal_midpoint_half_up": {
+      "mismatched_cells": 0,
+      "max_abs_diff_dollars": 0
+    },
+    "float_midpoint_python_round": {
+      "mismatched_cells": 3403,
+      "max_abs_diff_dollars": 1
+    },
+    "float_midpoint_floor_plus_half": {
+      "mismatched_cells": 0,
+      "max_abs_diff_dollars": 0
+    },
+    "decimal_midpoint_half_even": {
+      "mismatched_cells": 3403,
+      "max_abs_diff_dollars": 1
+    },
+    "decimal_midpoint_truncate": {
+      "mismatched_cells": 5581,
+      "max_abs_diff_dollars": 1
+    },
+    "formula_at_row_lower_bound": {
+      "mismatched_cells": 8236,
+      "max_abs_diff_dollars": 6
+    }
+  },
+  "skip_table_exact_formula": {
+    "cases": 400000,
+    "differs": 335551,
+    "max_abs_diff_dollars": 6.0,
+    "max_case": {
+      "income": 48500,
+      "status": "single",
+      "irs_table": 5590,
+      "exact_formula": 5584
+    },
+    "share_differs_pct": 83.9,
+    "differs_by_status": {
+      "single": 85271,
+      "mfj": 81152,
+      "mfs": 85271,
+      "hoh": 83857
+    }
+  },
+  "seam_at_100k": {
+    "single": {
+      "table_99999": 16909,
+      "worksheet_100000": 16914.0,
+      "jump_dollars": 5.0
+    },
+    "mfj": {
+      "table_99999": 11823,
+      "worksheet_100000": 11828.0,
+      "jump_dollars": 5.0
+    },
+    "mfs": {
+      "table_99999": 16909,
+      "worksheet_100000": 16914.0,
+      "jump_dollars": 5.0
+    },
+    "hoh": {
+      "table_99999": 15170,
+      "worksheet_100000": 15175.0,
+      "jump_dollars": 5.0
+    }
+  },
+  "worksheet_subtraction_check": {
+    "amounts": 20,
+    "match": 20
+  }
+}
